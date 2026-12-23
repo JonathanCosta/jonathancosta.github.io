@@ -326,7 +326,7 @@ h1, h2, h3, p { overflow-wrap: break-word; }
 .case-number { flex: 0 0 auto; color: var(--accent); font: 700 23px/.9 var(--display); letter-spacing: -.08em; text-align: right; }
 .case-number b { color: var(--muted); font: 10px var(--mono); letter-spacing: .08em; }
 .case-hero > .project-visual { min-height: 290px; margin-bottom: 0; }
-.case-hero__image { aspect-ratio: 2 / 1; }
+.case-hero__image { width: 100%; aspect-ratio: 2 / 1; }
 .case-content { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 90px; padding-top: 75px; padding-bottom: 90px; }
 .case-sidebar { display: flex; flex-direction: column; gap: 25px; align-self: start; position: sticky; top: 110px; }
 .case-sidebar > div:not(.case-sidebar__links) { display: flex; flex-direction: column; gap: 5px; padding-bottom: 17px; border-bottom: 1px solid var(--line); }
