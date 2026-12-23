@@ -26,7 +26,7 @@ Abra `preview.html` no navegador para visualizar a página inicial sem instalar 
 
 ## Requisitos
 
-- Node.js 22.22.0 ou superior.
+- Node.js 22.24.0 ou superior.
 - npm 10 ou superior.
 
 O arquivo `.nvmrc` registra a versão de referência do Node.
