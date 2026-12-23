@@ -18,6 +18,7 @@ export type ProjectExplorerItem = Pick<
   | 'status'
   | 'repository'
   | 'demo'
+  | 'image'
 >;
 
 export default function ProjectExplorer({ projects }: { projects: ProjectExplorerItem[] }) {
@@ -70,8 +71,15 @@ export default function ProjectExplorer({ projects }: { projects: ProjectExplore
         <div className="project-grid">
           {filtered.map((project) => (
             <article className="project-card" key={project.slug}>
-              <a className="project-card__visual-link" href={`/projetos/${project.slug}/`} aria-hidden="true" tabIndex={-1}>
-                <div className={`project-visual visual-${project.visual} project-visual--compact`} aria-hidden="true">
+              {project.image ? (
+                <div className="project-card__visual-link">
+                  <div className="project-visual project-visual--image">
+                    <img src={project.image.src} alt={project.image.alt} loading="lazy" decoding="async" width={1440} height={720} />
+                  </div>
+                </div>
+              ) : (
+                <a className="project-card__visual-link" href={`/projetos/${project.slug}/`} aria-hidden="true" tabIndex={-1}>
+                  <div className={`project-visual visual-${project.visual} project-visual--compact`} aria-hidden="true">
                   <div className="visual-windowbar"><i></i><i></i><i></i><span>{project.eyebrow}</span></div>
                   {project.visual === 'flow' && <div className="visual-flow"><div className="flow-node"><b>LOJA</b><small>Pedidos</small></div><span className="flow-link">→</span><div className="flow-node flow-node--accent"><b>WORKER</b><small>Fila / Retry</small></div><span className="flow-link">→</span><div className="flow-node"><b>ERP</b><small>Dados</small></div></div>}
                   {project.visual === 'list' && <div className="visual-list"><div className="visual-total"><span>LISTA ATUAL</span><strong>Minha compra <b>03 itens</b></strong></div>{['Arroz integral','Leite','Café'].map((item, i) => <div className="visual-list-row" key={item}><i></i><span>{item}</span><b>{['R$ 12,90','R$ 5,49','R$ 18,00'][i]}</b></div>)}</div>}
@@ -80,8 +88,9 @@ export default function ProjectExplorer({ projects }: { projects: ProjectExplore
                   {project.visual === 'alphabet' && <div className="visual-letters"><b>A</b><b>B</b><b>C</b><span>OUVIR · DESCOBRIR · APRENDER</span></div>}
                   {project.visual === 'space' && <div className="visual-space"><span className="planet planet--one"></span><span className="planet planet--two"></span><span className="planet planet--three"></span><b>EXPLORAÇÃO DO SISTEMA SOLAR</b></div>}
                   <div className="visual-bottom"><span>JM / LAB</span><span>CASE / {project.category.toUpperCase()}</span></div>
-                </div>
-              </a>
+                  </div>
+                </a>
+              )}
               <div className="project-card__content">
                 <div className="project-card__meta"><span>{project.kind}</span><span>{project.categoryLabel}</span>{project.status && <span className="project-status">{project.status}</span>}</div>
                 <h3><a href={`/projetos/${project.slug}/`}>{project.name}</a></h3>

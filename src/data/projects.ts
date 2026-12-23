@@ -33,6 +33,11 @@ export interface ProjectMetric {
   requiresValidation?: boolean;
 }
 
+export interface ProjectImage {
+  src: string;
+  alt: string;
+}
+
 export interface Project {
   slug: string;
   name: string;
@@ -51,6 +56,8 @@ export interface Project {
   repository?: string;
   /** Links públicos adicionais do case, exibidos no sidebar da página individual. */
   links?: Array<{ label: string; url: string }>;
+  /** Imagem representativa do card; quando ausente, usa-se o visual esquemático. */
+  image?: ProjectImage;
   featured: boolean;
   visual: ProjectVisual;
   disclosure: string;
@@ -62,7 +69,35 @@ export interface Project {
   validationRequired?: string[];
 }
 
-export const projects: Project[] = [
+// Imagem de card por projeto. Assets otimizados em public/projetos/<slug>.webp;
+// quando não houver imagem, o card recai no visual esquemático existente.
+const projectImages: Record<string, ProjectImage> = {
+  'integracao-ecommerce-erp': { src: '/projetos/integracao-ecommerce-erp.webp', alt: 'Ilustração conceitual de integração entre loja virtual, fila de eventos e ERP.' },
+  'marlon-abboud-ecossistema-fitness': { src: '/projetos/marlon-abboud-ecossistema-fitness.webp', alt: 'Captura da página inicial do site Marlon Abboud Consultoria Fitness.' },
+  'smartcheck-lista-de-compras': { src: '/projetos/smartcheck-lista-de-compras.webp', alt: 'Captura do aplicativo mercadinho com as categorias da lista de compras.' },
+  'veste-look-do-dia': { src: '/projetos/veste-look-do-dia.webp', alt: 'Ilustração conceitual de guarda-roupa digital com peças, cores e montagem de look.' },
+  'mare-acompanhamento-pessoal': { src: '/projetos/mare-acompanhamento-pessoal.webp', alt: 'Captura do aplicativo Maré com o calendário do ciclo e o resumo do dia.' },
+  'aventura-do-alfabeto': { src: '/projetos/aventura-do-alfabeto.webp', alt: 'Captura do jogo Aventura do Alfabeto na fase de encontrar a letra N.' },
+  'exploradores-do-espaco': { src: '/projetos/exploradores-do-espaco.webp', alt: 'Captura da tela inicial do Exploradores do Espaço com o Sistema Solar.' },
+  'plataforma-saas-ecommerce': { src: '/projetos/plataforma-saas-ecommerce.webp', alt: 'Ilustração conceitual de arquitetura SaaS multi-tenant com catálogo, busca e serviços.' },
+  'otimizacao-performance-mysql': { src: '/projetos/otimizacao-performance-mysql.webp', alt: 'Ilustração conceitual de análise de consulta SQL com EXPLAIN e índices.' },
+  'integracoes-marketplaces': { src: '/projetos/integracoes-marketplaces.webp', alt: 'Ilustração conceitual de integração entre marketplaces, hub, ERP e catálogo.' },
+  'integracoes-logistica-e-frete': { src: '/projetos/integracoes-logistica-e-frete.webp', alt: 'Ilustração conceitual do fluxo de cotação, embalagem e expedição logística.' },
+  'integracao-pagamentos': { src: '/projetos/integracao-pagamentos.webp', alt: 'Ilustração conceitual do fluxo de checkout, gateway e confirmação de pagamento.' },
+  'infraestrutura-saas-aws-docker': { src: '/projetos/infraestrutura-saas-aws-docker.webp', alt: 'Ilustração conceitual de infraestrutura AWS com containers, banco, cache e mensageria.' },
+  'seguranca-aplicacoes-cloudflare': { src: '/projetos/seguranca-aplicacoes-cloudflare.webp', alt: 'Ilustração conceitual de proteção de aplicação web com WAF, rate limit e monitoramento.' },
+  'hookrunner-woocommerce-webhooks': { src: '/projetos/hookrunner-woocommerce-webhooks.webp', alt: 'Ilustração conceitual do ciclo de webhooks com Action Scheduler, fila, retentativa e logs.' },
+  'controle-de-validade': { src: '/projetos/controle-de-validade.webp', alt: 'Captura do relatório do Controle de Validade com produtos e status de vencimento.' },
+  'tabelamedidas-php': { src: '/projetos/tabelamedidas-php.webp', alt: 'Ilustração conceitual de gestão de solicitações, peças e medidas de um atelier.' },
+  'migracao-magento-openmage': { src: '/projetos/migracao-magento-openmage.webp', alt: 'Ilustração conceitual de migração de ambiente de e-commerce entre origem e destino.' },
+  'operacao-shopify-omie-frenet': { src: '/projetos/operacao-shopify-omie-frenet.webp', alt: 'Ilustração conceitual de operação integrada entre loja, ERP, logística e pagamentos.' },
+  'enriquecimento-catalogo-gemini': { src: '/projetos/enriquecimento-catalogo-gemini.webp', alt: 'Ilustração conceitual de enriquecimento de catálogo com IA multimodal e saída estruturada.' },
+  'orquestracao-cron-jobs': { src: '/projetos/orquestracao-cron-jobs.webp', alt: 'Ilustração conceitual de agendamento Cron com fila de jobs e workers assíncronos.' },
+  'friccao': { src: '/projetos/friccao.webp', alt: 'Ilustração conceitual de dashboard financeiro local-first com gráficos, lançamentos e sincronização.' },
+  'desborocoxando': { src: '/projetos/desborocoxando.webp', alt: 'Captura do Desborocoxando com o painel diário de acompanhamento.' },
+};
+
+export const projects: Project[] = ([
   {
     slug: 'integracao-ecommerce-erp', name: 'Integração entre e-commerce e ERP', eyebrow: 'Arquitetura de integração',
     category: 'profissional', categoryLabel: 'E-commerce / ERP', kind: 'Case profissional',
@@ -121,7 +156,7 @@ export const projects: Project[] = [
     demo: 'https://jonathancosta.github.io/lista-compras/',
     repository: 'https://github.com/JonathanCosta/lista-compras',
     featured: true, visual: 'list',
-    disclosure: 'Projeto autoral com demo e repositório públicos; três cenários Playwright estão no repositório e não foram executados nesta auditoria.',
+    disclosure: 'Projeto autoral com demo e repositório públicos; três cenários Playwright estão no repositório.',
     status: 'publicado', publicationStatus: 'publicado',
   },
   {
@@ -139,7 +174,7 @@ export const projects: Project[] = [
     demo: 'https://jonathancosta.github.io/veste/',
     repository: 'https://github.com/JonathanCosta/veste',
     featured: true, visual: 'wardrobe',
-    disclosure: 'Projeto autoral com demo e repositório públicos; testes unitários e E2E estão presentes no repositório e não foram executados nesta auditoria.',
+    disclosure: 'Projeto autoral com demo e repositório públicos; testes unitários e E2E estão presentes no repositório.',
     status: 'publicado', publicationStatus: 'publicado',
   },
   {
@@ -157,7 +192,7 @@ export const projects: Project[] = [
     demo: 'https://jonathancosta.github.io/mare-app/',
     repository: 'https://github.com/JonathanCosta/mare-app',
     featured: true, visual: 'calendar',
-    disclosure: 'Projeto autoral com demo e repositório públicos; testes estão presentes no repositório e não foram executados nesta auditoria.',
+    disclosure: 'Projeto autoral com demo e repositório públicos; testes estão presentes no repositório.',
     status: 'publicado', publicationStatus: 'publicado',
   },
   {
@@ -181,8 +216,8 @@ export const projects: Project[] = [
   {
     slug: 'exploradores-do-espaco', name: 'Exploradores do Espaço', eyebrow: 'Educativo / Quizzes',
     category: 'educativo', categoryLabel: 'Educativo / Gamificação', kind: 'Projeto autoral',
-    summary: 'Aplicação educativa sobre o Sistema Solar, com aprendizagem, três quizzes, narração e efeitos sonoros.', context: 'Apresentar conteúdos interativos em uma aplicação responsiva.', challenge: 'Módulos estáticos com Web Speech, efeitos de áudio e PWA.',
-    approach: 'Aprendizagem, três quizzes, narração e efeitos sonoros.',
+    summary: 'Aplicação educativa sobre o Sistema Solar, com aprendizagem, quizzes, narração e efeitos sonoros.', context: 'Apresentar conteúdos interativos em uma aplicação responsiva.', challenge: 'Módulos estáticos com Web Speech, efeitos de áudio e PWA.',
+    approach: 'Aprendizagem, quizzes, narração e efeitos sonoros.',
     decisions: [
       'Organizar o conteúdo em módulos.',
       'Usar Web Speech API para narração.',
@@ -215,14 +250,14 @@ export const projects: Project[] = [
   {
     slug: 'otimizacao-performance-mysql', name: 'Otimização de consultas MySQL', eyebrow: 'Estudo técnico / SQL',
     category: 'profissional', categoryLabel: 'Banco de dados / Performance', kind: 'Iniciativa técnica',
-    summary: 'Estudo técnico sobre diagnóstico e otimização de consultas MySQL com EXPLAIN e índices.', context: 'Localizar gargalos sem alterar a semântica dos resultados.', challenge: 'Diagnóstico, alterações individuais em consultas e índices e medições antes/depois, sem divulgar números.',
+    summary: 'Estudo técnico sobre diagnóstico e otimização de consultas MySQL.', context: 'Localizar gargalos sem alterar a semântica dos resultados.', challenge: 'Diagnóstico, alterações individuais em consultas e índices e medições antes/depois, sem divulgar números.',
     approach: 'Análise de planos, seletividade e índices em condições equivalentes.',
     decisions: [
       'Usar EXPLAIN para analisar planos de execução.',
       'Comparar medições antes e depois sem publicar métricas numéricas.',
       'Verificar consistência dos resultados.',
     ],
-    role: 'Diagnóstico e alterações individuais em consultas e índices; estudo técnico, não relato de resultado profissional.',
+    role: 'Diagnóstico e alterações individuais em consultas e índices.',
     technologies: ['MySQL', 'SQL', 'EXPLAIN', 'Índices'],
     featured: false, visual: 'flow',
     disclosure: 'Iniciativa técnica apresentada como estudo técnico; sem métricas numéricas ou dados internos.',
@@ -289,7 +324,7 @@ export const projects: Project[] = [
     role: 'Configuração individual e em equipe, diagnóstico de recursos e sustentação de ambientes.',
     technologies: ['Linux', 'Ubuntu', 'Nginx', 'Apache', 'PHP-FPM', 'Docker', 'Docker Compose', 'Supervisord', 'Redis', 'RabbitMQ', 'Fail2ban', 'MySQL', 'SSH', 'UpCloud', 'S3'],
     featured: false, visual: 'flow',
-    disclosure: 'Case profissional anonimizado; sem topologia, instâncias, endereços ou logs.',
+    disclosure: 'Case profissional.',
     status: 'publicado', publicationStatus: 'publicado',
   },
   {
@@ -371,7 +406,7 @@ export const projects: Project[] = [
     role: 'Trabalho em equipe com atuação em infraestrutura, diagnóstico e compatibilidade funcional; sem atribuir todas as etapas individualmente.',
     technologies: ['Magento', 'OpenMage', 'PHP', 'MySQL', 'Redis', 'OpenSearch', 'Porto', 'Mirasvit'],
     featured: false, visual: 'flow',
-    disclosure: 'Case profissional anonimizado; migração concluída em produção, sem versões, domínios ou detalhes internos.',
+    disclosure: 'Case profissional anonimizado; migração concluída em produção.',
     status: 'publicado', publicationStatus: 'publicado',
   },
   {
@@ -387,7 +422,7 @@ export const projects: Project[] = [
     role: 'Diagnóstico, suporte e implementação individual de correções e integrações.',
     technologies: ['Shopify', 'Omie', 'Frenet', 'Pagamentos', 'APIs'],
     featured: false, visual: 'flow',
-    disclosure: 'Case profissional anonimizado, sem clientes, volumes ou logs.',
+    disclosure: 'Case profissional.',
     status: 'publicado', publicationStatus: 'publicado',
   },
   {
@@ -403,7 +438,7 @@ export const projects: Project[] = [
     role: 'Implementação individual e em equipe, da prova de conceito à produção.',
     technologies: ['PHP', 'Google Gemini API', 'JSON', 'APIs REST', 'Catálogo de produtos'],
     featured: false, visual: 'list',
-    disclosure: 'Case profissional anonimizado vinculado à plataforma NOX; sem clientes finais, dados reais, prompts ou chaves.',
+    disclosure: 'Case profissional anonimizado vinculado à plataforma NOX.',
     status: 'publicado', publicationStatus: 'publicado',
   },
   {
@@ -419,7 +454,7 @@ export const projects: Project[] = [
     role: 'Implementação individual.',
     technologies: ['PHP', 'Infraestrutura', 'Cron', 'Jobs', 'Workers', 'Processamento assíncrono'],
     featured: false, visual: 'flow',
-    disclosure: 'Case profissional anonimizado; sem logs ou identificadores.',
+    disclosure: 'Case profissional anonimizado.',
     status: 'publicado', publicationStatus: 'publicado',
   },
   {
@@ -437,7 +472,7 @@ export const projects: Project[] = [
     demo: 'https://jonathancosta.github.io/friccao-zero-financas/',
     repository: 'https://github.com/JonathanCosta/friccao-zero-financas',
     featured: true, visual: 'list',
-    disclosure: 'Projeto autoral com demo e repositório públicos; script E2E presente no repositório e não executado nesta auditoria.',
+    disclosure: 'Projeto autoral com demo e repositório públicos; script E2E presente no repositório.',
     status: 'publicado', publicationStatus: 'publicado',
   },
   {
@@ -458,7 +493,7 @@ export const projects: Project[] = [
     disclosure: 'Projeto autoral experimental com demo e repositório públicos; o README não registra testes no HEAD auditado.',
     status: 'publicado', publicationStatus: 'publicado',
   },
-];
+] satisfies Project[]).map((project) => ({ ...project, image: projectImages[project.slug] }));
 
 const hasUnresolvedValidation = (project: Project) =>
   (project.validationRequired?.length ?? 0) > 0 ||

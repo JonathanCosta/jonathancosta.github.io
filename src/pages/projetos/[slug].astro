@@ -45,7 +45,13 @@ const projectSchema = {
       <a class="back-link" href="/projetos/"><Icon name="arrow-right" size={15}/> Voltar aos projetos</a>
       <p class="eyebrow">ESTUDO DE CASO / {project.category.toUpperCase()}</p>
       <div class="case-title-row"><div><span class="case-kind">{project.kind} · {project.categoryLabel}</span><h1>{project.name}</h1><p class="case-lead">{project.summary}</p></div><div class="case-number">JM<br/><b>/{project.slug.slice(0, 3).toUpperCase()}</b></div></div>
-      <ProjectVisual project={project} />
+      {project.image ? (
+        <div class="project-visual project-visual--image case-hero__image">
+          <img src={project.image.src} alt={project.image.alt} loading="eager" decoding="async" width="1440" height="720" />
+        </div>
+      ) : (
+        <ProjectVisual project={project} />
+      )}
     </section>
     <section class="wrap case-content">
       <aside class="case-sidebar">
