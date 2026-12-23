@@ -1,0 +1,129 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+import { career, courseGroups, site } from '../data/site';
+
+const description = `Trajetória de ${site.name}: experiência em desenvolvimento web, e-commerce, integrações e infraestrutura desde ${site.experienceSince}, formação acadêmica e cursos.`;
+const homeUrl = `${site.url}/`;
+const profileSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  name: 'Trajetória profissional, formação e cursos',
+  description,
+  url: `${site.url}/sobre/`,
+  inLanguage: 'pt-BR',
+  isPartOf: { '@type': 'WebSite', '@id': `${homeUrl}#website`, url: homeUrl },
+  mainEntity: {
+    '@type': 'Person',
+    '@id': `${homeUrl}#person`,
+    name: site.name,
+    url: homeUrl,
+    jobTitle: site.role,
+    description: 'Desenvolvedor web com atuação em e-commerce, integrações de sistemas e infraestrutura Linux.',
+    hasCredential: {
+      '@type': 'EducationalOccupationalCredential',
+      credentialCategory: 'Graduação',
+      name: site.education,
+    },
+    sameAs: [site.github, site.freelance],
+  },
+};
+---
+<BaseLayout title="Trajetória profissional, formação e cursos" description={description} breadcrumbs={[{ name: 'Início', url: homeUrl }, { name: 'Sobre', url: `${site.url}/sobre/` }]} jsonLd={profileSchema}>
+  <main id="conteudo" class="subpage-main">
+    <section class="subpage-hero wrap">
+      <p class="eyebrow">SOBRE / TRAJETÓRIA</p>
+      <h1>Entender o software também é entender <em>onde ele funciona.</em></h1>
+      <p>Sou Jonathan Martins, desenvolvedor web graduado em {site.education}. Desde {site.experienceSince}, trabalho com tecnologia aplicada a sites, sistemas e operações de comércio eletrônico.</p>
+      <div class="subpage-meta"><span>{site.role} · {site.location}</span><span>Atuação desde {site.experienceSince}</span></div>
+    </section>
+    <section class="wrap about-grid section-space--small">
+      <article class="about-prose">
+        <p class="eyebrow">01 / VISÃO DE TRABALHO</p>
+        <h2>O desenvolvimento não termina quando o código funciona.</h2>
+        <p>Uma aplicação depende de banco de dados, serviços externos, infraestrutura, integrações e processos operacionais. Minha atuação procura considerar essas partes em conjunto, para que a solução seja viável não apenas na implementação, mas também na manutenção.</p>
+        <p>Tenho experiência com plataformas de comércio eletrônico, desenvolvimento em PHP, integrações entre sistemas e administração de ambientes Linux. Também mantenho projetos pessoais para explorar aplicações offline-first, persistência local e experiências web.</p>
+        <p>Minha trajetória passou por desenvolvimento web, suporte de e-commerces, liderança técnica, arquitetura e infraestrutura. Gosto de investigar a causa dos problemas, compreender as restrições do ambiente e escolher soluções proporcionais ao contexto.</p>
+      </article>
+      <aside class="about-aside">
+        <div class="about-aside__mark">JM<span> / {site.experienceSince}—</span></div>
+        <div><span class="eyebrow">ATUAÇÃO</span><b>{site.role}</b></div>
+        <div><span class="eyebrow">PERFIL TÉCNICO</span><b>Aplicação · Integração · Infraestrutura</b></div>
+        <a class="text-link" href={site.github} target="_blank" rel="noopener noreferrer">Acompanhar no GitHub <Icon name="arrow-up-right" size={15}/></a>
+        <a class="text-link" href={site.freelance} target="_blank" rel="noopener noreferrer">Perfil no 99Freelas <Icon name="arrow-up-right" size={15}/></a>
+      </aside>
+    </section>
+    <section class="section-space--small" id="experiencia">
+      <div class="wrap experience-grid">
+        <div class="experience-intro">
+          <p class="eyebrow">02 / EXPERIÊNCIA PROFISSIONAL</p>
+          <h2>Uma trajetória entre aplicação, <em>operação e infraestrutura.</em></h2>
+          <p>Do desenvolvimento web e web design ao suporte de e-commerces, liderança técnica, arquitetura de software e infraestrutura.</p>
+          <p class="trajectory-note">A responsabilidade pela infraestrutura acompanha minha atuação desde 2019; na etapa mais recente, passou a incluir foco em segurança dos ambientes.</p>
+        </div>
+        <div class="experience-timeline">
+          {career.map((job) => (
+            <article class="timeline-item">
+              <span class="timeline-marker"></span>
+              <div class="timeline-date">{job.period}</div>
+              <h3>{job.role} <span>— {job.company}</span></h3>
+              {job.context && <p class="timeline-context">{job.context}</p>}
+              <ul class="timeline-highlights">
+                {job.highlights.map((item) => <li>{item}</li>)}
+              </ul>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section-space--small" id="formacao">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">03 / FORMAÇÃO E ESTUDOS</p>
+          <h2>Formação acadêmica e <em>aprendizado contínuo.</em></h2>
+        </div>
+        <p class="section-intro">Graduação e cursos de aperfeiçoamento realizados ao longo da trajetória.</p>
+      </div>
+      <div class="education-highlight">
+        <div class="education-highlight__head">
+          <span class="timeline-date">{site.educationPeriod}</span>
+          <h3>{site.education}</h3>
+        </div>
+      </div>
+      <div class="studies-heading">
+        <h3>Cursos de aperfeiçoamento <span>· Udemy</span></h3>
+        <p class="section-footnote">Cursos realizados ao longo da trajetória, apresentados como estudos e prática — não como certificações profissionais.</p>
+      </div>
+      <div class="course-grid">
+        {courseGroups.map((group) => (
+          <article>
+            <h3>{group.name}</h3>
+            <ul class="course-links">
+              {group.courses.map((course) => (
+                <li>
+                  <a href={course.url} target="_blank" rel="noopener noreferrer">
+                    <span>{course.title}</span>
+                    <Icon name="arrow-up-right" size={12} />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </article>
+        ))}
+      </div>
+      <p class="section-footnote">Além dos cursos, os temas de estudo e prática incluem integrações com ERP e webhooks, plataformas Shopify, WooCommerce e Laravel, servidores Apache e Nginx, Kanban e governança de TI.</p>
+    </section>
+    <section class="section-space section-specialties">
+      <div class="wrap">
+        <div class="section-heading section-heading--light"><div><p class="eyebrow">04 / PRINCÍPIOS</p><h2>Uma prática técnica <em>orientada ao contexto.</em></h2></div></div>
+        <div class="principles-grid">
+          <article><span>01</span><h3>Compreender antes de alterar</h3><p>Conhecer o ambiente e os efeitos colaterais antes de modificar sistemas em operação.</p></article>
+          <article><span>02</span><h3>Preferir soluções sustentáveis</h3><p>Considerar legibilidade, compatibilidade, segurança e manutenção ao escolher uma implementação.</p></article>
+          <article><span>03</span><h3>Observar o sistema completo</h3><p>Conectar aplicação, banco de dados, integrações e infraestrutura na análise do problema.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="wrap about-cta section-space--small"><p class="eyebrow">PRÓXIMO PASSO</p><h2>Vamos conversar sobre tecnologia?</h2><a class="button button--primary" href="/#contato">Entrar em contato <Icon name="arrow-up-right" size={16}/></a></section>
+  </main>
+</BaseLayout>

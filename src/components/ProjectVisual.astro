@@ -1,0 +1,52 @@
+---
+import type { Project } from '../data/projects';
+interface Props { project: Project; compact?: boolean; }
+const { project, compact = false } = Astro.props;
+---
+<div class:list={['project-visual', `visual-${project.visual}`, { 'project-visual--compact': compact }]} aria-hidden="true">
+  <div class="visual-windowbar"><i></i><i></i><i></i><span>{project.eyebrow}</span></div>
+  {project.visual === 'flow' && (
+    <div class="visual-flow">
+      <div class="flow-node"><b>LOJA</b><small>Pedidos</small></div>
+      <span class="flow-link">→</span>
+      <div class="flow-node flow-node--accent"><b>WORKER</b><small>Fila / Retry</small></div>
+      <span class="flow-link">→</span>
+      <div class="flow-node"><b>ERP</b><small>Dados</small></div>
+    </div>
+  )}
+  {project.visual === 'list' && (
+    <div class="visual-list">
+      <div class="visual-total"><span>LISTA ATUAL</span><strong>Minha compra <b>03 itens</b></strong></div>
+      <div class="visual-list-row"><i></i><span>Arroz integral</span><b>R$ 12,90</b></div>
+      <div class="visual-list-row"><i></i><span>Leite</span><b>R$ 5,49</b></div>
+      <div class="visual-list-row"><i></i><span>Café</span><b>R$ 18,00</b></div>
+    </div>
+  )}
+  {project.visual === 'wardrobe' && (
+    <div class="visual-wardrobe">
+      <div class="wardrobe-piece wardrobe-piece--one"></div>
+      <div class="wardrobe-piece wardrobe-piece--two"></div>
+      <div class="wardrobe-piece wardrobe-piece--three"></div>
+      <div class="wardrobe-note"><span>LOOK DO DIA</span><b>Combinações</b><small>Acervo local</small></div>
+    </div>
+  )}
+  {project.visual === 'calendar' && (
+    <div class="visual-calendar"><div class="calendar-head"><b>MEU HISTÓRICO</b><span>◦ ◦ ◦</span></div><div class="calendar-days">{Array.from({ length: 21 }, (_, i) => <i class:list={{ selected: [2, 5, 8, 13, 17].includes(i) }}>{i + 1}</i>)}</div></div>
+  )}
+  {project.visual === 'alphabet' && (
+    <div class="visual-letters"><b>A</b><b>B</b><b>C</b><span>OUVIR · DESCOBRIR · APRENDER</span></div>
+  )}
+  {project.visual === 'space' && (
+    <div class="visual-space"><span class="planet planet--one"></span><span class="planet planet--two"></span><span class="planet planet--three"></span><b>EXPLORAÇÃO DO SISTEMA SOLAR</b></div>
+  )}
+  {project.visual === 'ecosystem' && (
+    <div class="visual-flow">
+      <div class="flow-node"><b>GESTÃO</b><small>Alunos / treinos</small></div>
+      <span class="flow-link">↔</span>
+      <div class="flow-node flow-node--accent"><b>PLANOS</b><small>Comercial</small></div>
+      <span class="flow-link">↔</span>
+      <div class="flow-node"><b>FITNESS</b><small>Revenda</small></div>
+    </div>
+  )}
+  <div class="visual-bottom"><span>JМ / LAB</span><span>01—{project.category === 'profissional' ? '04' : '06'}</span></div>
+</div>

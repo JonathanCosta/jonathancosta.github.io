@@ -1,0 +1,258 @@
+# Jonathan Martins — Portfólio (conteúdo completo)
+
+Site: https://jonathancosta.github.io
+Idioma: pt-BR
+
+## Início
+
+Tecnologia que conecta aplicações, operações e infraestrutura. Desenvolvo, integro e mantenho soluções digitais com foco em e-commerce, sistemas web, integrações e infraestrutura Linux.
+
+Trajetória desde 2013. PHP + E-commerce. Brasil (atuação remota).
+
+## Trajetória profissional
+
+Ordem cronológica. As duas passagens pela Nitro E-com representam momentos distintos de atuação e responsabilidades.
+
+### 2013–2019 · NoxVox
+
+Desenvolvimento web e web design. Empresa de tecnologia e desenvolvimento web.
+
+- Desenvolvimento de sites e web design.
+- Soluções voltadas ao comércio eletrônico.
+- Primeiros contatos com criação e manutenção de infraestrutura.
+
+### 2019–2021 · Nitro E-com
+
+Suporte e desenvolvimento de e-commerces.
+
+- Suporte técnico de lojas virtuais como foco principal.
+- Desenvolvimento de e-commerces e configuração de novas lojas.
+- Atividades relacionadas à infraestrutura dos ambientes.
+
+### 2021 · Total Metrica
+
+Tech Leader.
+
+- Responsável pela equipe de desenvolvimento.
+- Integrações entre sistemas.
+- Participação nas decisões de arquitetura e tecnologia.
+- Criação e desenvolvimento de módulos, com foco principal na plataforma Magento.
+- Responsabilidade pela infraestrutura.
+
+### 2022–2026 · Nitro E-com
+
+Desenvolvimento, arquitetura, infraestrutura e segurança.
+
+- Participação nas decisões de arquitetura e tecnologia.
+- Evolução e desenvolvimento da plataforma.
+- Transformação da plataforma Nox em SaaS multi-tenant, na equipe responsável por sua evolução.
+- Responsabilidade pela infraestrutura, com atuação voltada à segurança dos ambientes.
+
+A responsabilidade pela infraestrutura acompanha a atuação desde 2019; na etapa mais recente, passou a incluir foco em segurança. A Nitro E-com é citada como experiência profissional, não como vínculo atual.
+
+## Formação e estudos
+
+Formação acadêmica: Análise e Desenvolvimento de Sistemas (2015–2017).
+
+Cursos de aperfeiçoamento realizados na Udemy, sem datas individuais registradas:
+
+### Desenvolvimento web e WordPress
+
+- [Faça um Site Wordpress Com Elementor em 60 minutos](https://www.udemy.com/course/curso-de-wordpress-elementor/)
+- [Criar Tema para WordPress](https://www.udemy.com/course/criar-tema-para-wordpress/)
+- [Criando Páginas Web com o GitHub Pages](https://www.udemy.com/course/github-pages/)
+- [Criando sites estáticos com Jekyll](https://www.udemy.com/course/draft/1243098/)
+- [Template com Bootstrap](https://www.udemy.com/course/template-com-bootstrap/)
+- [Curso de Performance Web](https://www.udemy.com/course/draft/1325922/)
+
+### PHP, Composer, Magento e ferramentas
+
+- [Aprenda PHP na Prática](https://www.udemy.com/course/aprenda-php-na-pratica/)
+- [Ferramentas e dicas matadoras para o desenvolvimento Magento](https://www.udemy.com/course/ferramentas-e-dicas-para-magento/)
+- [Composer para iniciantes](https://www.udemy.com/course/draft/1334952/)
+- [Composer gerenciador de dependências para PHP](https://www.udemy.com/course/draft/1139504/)
+- [Domine o sublime text](https://www.udemy.com/course/draft/1502646/)
+
+### Infraestrutura, Linux e Docker
+
+- [MasterClass Docker para Devs](https://www.udemy.com/course/masterclass-docker-para-devs/)
+- [Docker fundamental - Aprenda a utilizar a ferramenta](https://www.udemy.com/course/docker-fundamental-aprenda-a-utilizar-a-ferramenta/)
+- [Firewall Linux com IPTables](https://www.udemy.com/course/firewall-linux-com-iptables/)
+- [Monitoramento de Servidores Linux](https://www.udemy.com/course/monitoramentolinux/)
+
+### Segurança, governança e LGPD
+
+- [Introdução à Segurança da Informação](https://www.udemy.com/course/introducao-a-seguranca-da-informacao/)
+- [Hackeando sua primeira máquina](https://www.udemy.com/course/draft/2936566/)
+- [Breve Introdução aos Exploits para Hackers e Pentest](https://www.udemy.com/course/draft/2322822/)
+- [LGPD - Lei geral de proteção de dados para leigos](https://www.udemy.com/course/lgpd-lei-geral-de-protecao-de-dados-para-leigos/)
+- [APRENDA GRATUITAMENTE: Governança de TI](https://www.udemy.com/course/govstorming-governanca-de-ti-com-cobit/)
+
+### Git, GitHub e colaboração
+
+- [Git e contribuições para projetos Open Source](https://www.udemy.com/course/git-e-github/)
+- [Git e GitHub Completo: O Guia passo a passo](https://www.udemy.com/course/draft/1043780/)
+- [Git e Github para iniciantes](https://www.udemy.com/course/git-e-github-para-iniciantes/)
+
+### Banco de dados e linguagens
+
+- [Modelagem do Banco de Dados MySQL e linguagem SQL do ZERO](https://www.udemy.com/course/banco-de-dados-mysql-e-linguagem-sql/)
+- [Python para Iniciantes](https://www.udemy.com/course/python-para-iniciantes/)
+
+### Gestão, análise e comunicação
+
+- [Feedback Eficiente e a Cultura de Feedback](https://www.udemy.com/course/feedbackeficiente/)
+- [Curso de Google Analytics para Iniciantes](https://www.udemy.com/course/draft/1584994/)
+
+## Projetos publicados (23)
+
+### Integração entre e-commerce e ERP
+
+Arquitetura de integração entre loja virtual, ERP e processos operacionais, com implementação, manutenção e evolução de fluxos comerciais.
+
+Tecnologias: PHP, MySQL, REST, Webhooks, Linux, Nginx.
+
+### Marlon Abboud — Ecossistema Digital Fitness
+
+Ecossistema digital para consultoria fitness, iniciado em 2018: gestão de alunos e treinos, comercialização de planos e estrutura replicável para outros profissionais. Plataforma principal em Magento/OpenMage, landing pages comerciais e ambiente de revenda, com infraestrutura AWS e integrações PagBank/Wirecard. Indicadores informados pelo cliente: mais de 1.600 vendas e biblioteca com centenas de exercícios e vídeos.
+
+Tecnologias: Magento, OpenMage, AWS, PagBank, Wirecard, E-commerce, SaaS.
+
+### mercadinho
+
+Aplicação instalável para organizar compras por categorias, calcular totais e manter listas no dispositivo.
+
+Tecnologias: Vue 3, Vite, PWA, IndexedDB, Dexie, Service Worker, Playwright.
+
+### Veste — Look do Dia
+
+Guarda-roupa virtual para organizar peças, montar looks e registrar o uso no calendário.
+
+Tecnologias: Vue 3, JavaScript, Vite, Dexie, IndexedDB, PWA.
+
+### Maré — Acompanhamento Pessoal
+
+Aplicação de acompanhamento pessoal com registros históricos, calendário, gráficos e backup local.
+
+Tecnologias: Vue 3, Dexie, IndexedDB, PWA, Calendário, Gráficos.
+
+### Aventura do Alfabeto
+
+Jogo educativo interativo com quatro fases, reconhecimento de letras, áudio e progresso local.
+
+Tecnologias: HTML5, CSS3, JavaScript, Web Speech API, Web Audio API, PWA.
+
+### Exploradores do Espaço
+
+Aplicação educativa sobre o Sistema Solar, com aprendizagem, três quizzes, narração e efeitos sonoros.
+
+Tecnologias: HTML5, JavaScript, Tailwind CSS, Web Speech API, Service Worker, PWA.
+
+### Plataforma SaaS de e-commerce
+
+Desenvolvimento e evolução de plataforma SaaS de e-commerce com arquitetura PHP MVC, multi-tenant e serviços de apoio.
+
+Tecnologias: PHP MVC, Multi-tenant, RabbitMQ, Redis, Algolia, MySQL, APIs, JavaScript, Docker, fail2ban, Nginx.
+
+### Otimização de consultas MySQL
+
+Estudo técnico sobre diagnóstico e otimização de consultas MySQL com EXPLAIN e índices.
+
+Tecnologias: MySQL, SQL, EXPLAIN, Índices.
+
+### Integrações com marketplaces
+
+Integrações profissionais com Amazon FBA, Mercado Livre, Shopee, hubs e ERP para catálogo e pedidos.
+
+Tecnologias: Amazon FBA, Mercado Livre, Shopee, Hubs, ERP, APIs REST.
+
+### Integrações logísticas e cálculo de frete
+
+Integrações logísticas para Correios e Melhor Envio, com cubagem, embalagens, checkout e expedição.
+
+Tecnologias: PHP, APIs REST, Correios, Melhor Envio, Cubagem, Embalagens.
+
+### Integração de pagamentos
+
+Integrações de pagamentos para checkout, PIX, cartões, tokenização e confirmação de transações.
+
+Tecnologias: PHP, Rede/eRede, Cielo, Pagar.me, Mercado Pago, Netcred, PIX, Cartão, Tokenização.
+
+### Infraestrutura e sustentação de plataforma SaaS
+
+Configuração, diagnóstico e sustentação de ambientes Linux e AWS para aplicações comerciais.
+
+Tecnologias: Linux, Ubuntu, Nginx, Apache, PHP-FPM, Docker, Docker Compose, Supervisord, Redis, RabbitMQ, Fail2ban, MySQL, SSH, UpCloud, S3.
+
+### Proteção de aplicações com Cloudflare
+
+Configuração e manutenção de proteção de aplicações web com WAF, Rate Limiting e Turnstile.
+
+Tecnologias: Cloudflare, WAF, Rate Limiting, Turnstile, Logs.
+
+### HookRunner — Webhooks assíncronos para WooCommerce
+
+Plugin experimental para processar webhooks WooCommerce de forma assíncrona.
+
+Tecnologias: PHP, WordPress, WooCommerce, Webhooks, MySQL, Action Scheduler.
+
+### Controle de Validade
+
+PWA para registrar produtos e validades, ler EAN, consultar itens, gerar relatórios e manter dados localmente.
+
+Tecnologias: Vite, TypeScript, PWA, IndexedDB, idb, ZXing, Service Worker.
+
+### TabelaMedidas
+
+Aplicação PHP sob encomenda para um atelier controlar solicitações, peças, quantidades e medidas.
+
+Tecnologias: PHP 8.1+, Composer, PSR-4, FastRoute, PSR-15, Eloquent, Laminas SessionManager, Respect Validation, Mustache, AdminLTE.
+
+### Migração Magento / OpenMage
+
+Migração de ambiente Magento/OpenMage concluída em produção, com trabalho em equipe.
+
+Tecnologias: Magento, OpenMage, PHP, MySQL, Redis, OpenSearch, Porto, Mirasvit.
+
+### Operação integrada Shopify, Omie e Frenet
+
+Diagnóstico e suporte de operação integrada entre Shopify, Omie, Frenet, pagamentos e APIs.
+
+Tecnologias: Shopify, Omie, Frenet, Pagamentos, APIs.
+
+### Enriquecimento de catálogo com IA multimodal
+
+Integração funcional da API Gemini para gerar texto e imagem estruturados para catálogos de clientes.
+
+Tecnologias: PHP, Google Gemini API, JSON, APIs REST, Catálogo de produtos.
+
+### Orquestração de tarefas e processamento agendado
+
+Arquitetura de processamento com Cron separado dos jobs, workers e execução assíncrona.
+
+Tecnologias: PHP, Infraestrutura, Cron, Jobs, Workers, Processamento assíncrono.
+
+### dimdim — Gestão Financeira Fricção Zero
+
+Aplicação de gestão financeira com lançamentos, categorias, PIN, dashboard e gráficos.
+
+Tecnologias: Vue 3, TypeScript, Vite, Tailwind CSS, Dexie, IndexedDB, ApexCharts, PWA.
+
+### Desborocoxando
+
+Aplicação para registros, dashboard, calendário, gráficos e backup.
+
+Tecnologias: React 18, TypeScript, Vite, Tailwind CSS, Recharts, Zod, PWA.
+
+## Contato
+
+E-mail: jonathan-m.costa@hotmail.com
+GitHub: https://github.com/JonathanCosta
+99Freelas: https://www.99freelas.com.br/user/jonathan-martins
+Atendimento remoto / Brasil.
+
+## Informações adicionais
+
+- Sitemap: https://jonathancosta.github.io/sitemap-index.xml
+- robots.txt: https://jonathancosta.github.io/robots.txt
+- llms.txt: https://jonathancosta.github.io/llms.txt

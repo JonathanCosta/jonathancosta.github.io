@@ -1,0 +1,25 @@
+---
+import type { Project } from '../data/projects';
+import ProjectVisual from './ProjectVisual.astro';
+import Icon from './Icon.astro';
+interface Props { project: Project; featured?: boolean; }
+const { project, featured = false } = Astro.props;
+---
+<article class:list={['project-card', { 'project-card--featured': featured }]}>
+  <a class="project-card__visual-link" href={`/projetos/${project.slug}/`} aria-hidden="true" tabindex="-1">
+    <ProjectVisual project={project} compact={!featured} />
+  </a>
+  <div class="project-card__content">
+    <div class="project-card__meta"><span>{project.kind}</span><span>{project.categoryLabel}</span>{project.status && <span class="project-status">{project.status}</span>}</div>
+    <h3><a href={`/projetos/${project.slug}/`}>{project.name}</a></h3>
+    <p>{project.summary}</p>
+    <div class="tag-list">{project.technologies.slice(0, 5).map((technology) => <span>{technology}</span>)}</div>
+    <div class="project-card__links">
+      <a class="text-link" href={`/projetos/${project.slug}/`}>Ver estudo de caso <Icon name="arrow-up-right" size={15} /></a>
+      <div class="project-card__external">
+        {project.repository && <a href={project.repository} target="_blank" rel="noopener noreferrer" aria-label={`Repositório de ${project.name}`}><Icon name="github" size={16} /></a>}
+        {project.demo && <a href={project.demo} target="_blank" rel="noopener noreferrer" aria-label={`Demonstração de ${project.name}`}><Icon name="external" size={16} /></a>}
+      </div>
+    </div>
+  </div>
+</article>

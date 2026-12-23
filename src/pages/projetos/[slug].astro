@@ -1,0 +1,103 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ProjectVisual from '../../components/ProjectVisual.astro';
+import Icon from '../../components/Icon.astro';
+import { publishedProjects, getPublishedProject } from '../../data/projects';
+import { site } from '../../data/site';
+
+export function getStaticPaths() {
+  return publishedProjects.map((project) => ({ params: { slug: project.slug }, props: { slug: project.slug } }));
+}
+const { slug } = Astro.props;
+const project = getPublishedProject(slug);
+if (!project) throw new Error(`Projeto não encontrado ou não publicado: ${slug}`);
+const homeUrl = `${site.url}/`;
+const projectUrl = `${site.url}/projetos/${project.slug}/`;
+// CreativeWork: não há datas editoriais confirmadas, então datePublished/dateModified
+// não são emitidos (evita metadado inventado).
+const projectSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'CreativeWork',
+  name: project.name,
+  description: project.summary,
+  url: projectUrl,
+  mainEntityOfPage: { '@type': 'WebPage', '@id': projectUrl },
+  image: `${site.url}/og-portfolio.png`,
+  author: { '@type': 'Person', '@id': `${homeUrl}#person`, name: site.name, url: homeUrl },
+  inLanguage: 'pt-BR',
+  keywords: project.technologies.join(', '),
+};
+---
+<BaseLayout
+  title={project.name}
+  description={project.summary}
+  ogType="article"
+  ogImageAlt={`${project.name} — ${site.name}`}
+  breadcrumbs={[
+    { name: 'Início', url: homeUrl },
+    { name: 'Projetos', url: `${site.url}/projetos/` },
+    { name: project.name, url: projectUrl },
+  ]}
+  jsonLd={projectSchema}
+>
+  <main id="conteudo" class="subpage-main">
+    <section class="case-hero wrap">
+      <a class="back-link" href="/projetos/"><Icon name="arrow-right" size={15}/> Voltar aos projetos</a>
+      <p class="eyebrow">ESTUDO DE CASO / {project.category.toUpperCase()}</p>
+      <div class="case-title-row"><div><span class="case-kind">{project.kind} · {project.categoryLabel}</span><h1>{project.name}</h1><p class="case-lead">{project.summary}</p></div><div class="case-number">JM<br/><b>/{project.slug.slice(0, 3).toUpperCase()}</b></div></div>
+      <ProjectVisual project={project} />
+    </section>
+    <section class="wrap case-content">
+      <aside class="case-sidebar">
+        <div><span class="eyebrow">TIPO</span><b>{project.kind}</b></div>
+        <div><span class="eyebrow">CATEGORIA</span><b>{project.categoryLabel}</b></div>
+        {project.status && <div><span class="eyebrow">STATUS</span><b>{project.status}</b></div>}
+        <div><span class="eyebrow">ATUAÇÃO</span><b>{project.role}</b></div>
+        {project.services && project.services.length > 0 && (
+          <div><span class="eyebrow">SERVIÇOS RELACIONADOS</span><div class="tag-list">{project.services.map((service) => <span>{service}</span>)}</div></div>
+        )}
+        <div class="case-sidebar__links">
+          {project.demo && <a href={project.demo} target="_blank" rel="noopener noreferrer">Abrir demonstração <Icon name="arrow-up-right" size={15}/></a>}
+          {project.repository && <a href={project.repository} target="_blank" rel="noopener noreferrer">Ver repositório <Icon name="github" size={15}/></a>}
+          {project.links?.map((link) => (
+            <a href={link.url} target="_blank" rel="noopener noreferrer">{link.label} <Icon name="arrow-up-right" size={15}/></a>
+          ))}
+        </div>
+      </aside>
+      <article class="case-article">
+        <section><p class="eyebrow">01 / CONTEXTO</p><h2>O cenário</h2><p>{project.context}</p></section>
+        <section><p class="eyebrow">02 / DESAFIO</p><h2>O problema a resolver</h2><p>{project.challenge}</p></section>
+        <section><p class="eyebrow">03 / ABORDAGEM</p><h2>Como a solução foi pensada</h2><p>{project.approach}</p></section>
+        <section><p class="eyebrow">04 / DECISÕES TÉCNICAS</p><h2>Escolhas de arquitetura</h2><ul>{project.decisions.map((decision) => <li>{decision}</li>)}</ul></section>
+        <section><p class="eyebrow">05 / TECNOLOGIAS</p><h2>Stack relacionada</h2><div class="tag-list tag-list--large">{project.technologies.map((technology) => <span>{technology}</span>)}</div></section>
+        {project.results && project.results.length > 0 && (
+          <section><p class="eyebrow">06 / RESULTADOS</p><h2>Resultados alcançados</h2><ul>{project.results.map((result) => <li>{result}</li>)}</ul></section>
+        )}
+        {project.metrics && project.metrics.length > 0 && (
+          <section>
+            <p class="eyebrow">07 / MÉTRICAS</p>
+            <h2>Resultados quantitativos</h2>
+            <div class="metric-grid">
+              {project.metrics.map((metric) => (
+                <div class="metric-card">
+                  <span class="metric-label">{metric.label}</span>
+                  <div class="metric-values"><b>{metric.before}</b><span>→</span><b>{metric.after}</b></div>
+                  {metric.note && <p class="metric-note">{metric.note}</p>}
+                  {metric.requiresValidation && <p class="metric-warning">Métrica pendente de validação.</p>}
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
+        {project.validationRequired && project.validationRequired.length > 0 && (
+          <div class="case-disclosure case-disclosure--warning">
+            <b>Validação pendente</b>
+            <ul>{project.validationRequired.map((item) => <li>{item}</li>)}</ul>
+          </div>
+        )}
+        <div class="case-disclosure"><b>Transparência editorial</b><p>{project.disclosure}</p></div>
+      </article>
+    </section>
+    <section class="wrap case-next"><div><p class="eyebrow">CONTINUE EXPLORANDO</p><h2>Conheça outros projetos.</h2></div><a class="button button--primary" href="/projetos/">Ver catálogo completo <Icon name="arrow-up-right" size={16}/></a></section>
+  </main>
+</BaseLayout>

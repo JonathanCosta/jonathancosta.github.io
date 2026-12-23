@@ -1,0 +1,31 @@
+User-agent: *
+Allow: /
+
+# Crawlers de IA e assistentes (permitidos)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Mapas do site
+Sitemap: https://jonathancosta.github.io/sitemap-index.xml
+
+# Contexto para agentes de IA
+# https://jonathancosta.github.io/llms.txt
+# https://jonathancosta.github.io/llms-full.txt

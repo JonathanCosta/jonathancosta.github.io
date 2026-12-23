@@ -1,0 +1,14 @@
+---
+import { site } from '../data/site';
+import Icon from './Icon.astro';
+---
+<footer class="site-footer">
+  <div class="wrap site-footer__top">
+    <div><a class="footer-brand" href="/#inicio">Jonathan Martins<span> / WEB & SYSTEMS</span></a><p>Desenvolvimento, integrações e infraestrutura.</p></div>
+    <div class="site-footer__links">
+      <a class="text-link" href={site.github} target="_blank" rel="noopener noreferrer">GitHub <Icon name="arrow-up-right" size={15}/></a>
+      <a class="text-link" href={site.freelance} target="_blank" rel="noopener noreferrer">99Freelas <Icon name="arrow-up-right" size={15}/></a>
+    </div>
+  </div>
+  <div class="wrap site-footer__bottom"><span>© {new Date().getFullYear()} Jonathan Martins</span><span>Feito com engenharia, atenção aos detalhes e café.</span><a href="/sobre/">Sobre este portfólio</a></div>
+</footer>

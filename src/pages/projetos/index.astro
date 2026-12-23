@@ -1,0 +1,49 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ProjectExplorer from '../../components/react/ProjectExplorer';
+import { publishedProjects } from '../../data/projects';
+import { site } from '../../data/site';
+const projects = publishedProjects;
+// A ilha recebe apenas os campos usados pela UI, reduzindo o payload serializado.
+const explorerProjects = projects.map((project) => ({
+  slug: project.slug,
+  name: project.name,
+  eyebrow: project.eyebrow,
+  category: project.category,
+  categoryLabel: project.categoryLabel,
+  kind: project.kind,
+  summary: project.summary,
+  technologies: project.technologies,
+  visual: project.visual,
+  status: project.status,
+  repository: project.repository,
+  demo: project.demo,
+}));
+const itemList = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: 'Projetos e estudos de caso',
+  numberOfItems: projects.length,
+  itemListElement: projects.map((project, index) => ({
+    '@type': 'ListItem',
+    position: index + 1,
+    name: project.name,
+    url: `${site.url}/projetos/${project.slug}/`,
+  })),
+};
+---
+<BaseLayout title="Projetos e estudos de caso" description="Projetos autorais e estudos de arquitetura de Jonathan Martins em e-commerce, integrações, aplicações web e infraestrutura." breadcrumbs={[{ name: 'Início', url: `${site.url}/` }, { name: 'Projetos', url: `${site.url}/projetos/` }]} jsonLd={itemList}>
+  <main id="conteudo" class="subpage-main">
+    <section class="subpage-hero wrap">
+      <p class="eyebrow">PORTFÓLIO / 01</p>
+      <h1>Projetos, decisões e <em>engenharia aplicada.</em></h1>
+      <p>Uma seleção de projetos autorais e estudos de arquitetura. Cada página apresenta contexto, desafio, abordagem e decisões técnicas, sem confundir experimentos pessoais com trabalhos profissionais.</p>
+      <div class="subpage-meta"><span>{projects.length} projetos catalogados</span><span>Projetos pessoais + cases profissionais</span></div>
+    </section>
+    <section class="wrap projects-page-content">
+      <h2 class="sr-only">Catálogo de projetos</h2>
+      <div class="disclosure-note"><span class="disclosure-note__mark">INFO /</span><p>Os projetos autorais apontam para demonstrações e repositórios públicos informados no portfólio anterior. Cases profissionais são anonimizados quando necessário e não expõem dados ou ambientes proprietários.</p></div>
+      <ProjectExplorer client:visible projects={explorerProjects} />
+    </section>
+  </main>
+</BaseLayout>

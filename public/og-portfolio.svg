@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#d5e3d5" stroke-opacity=".12"/></pattern></defs>
+  <rect width="1200" height="630" fill="#102019"/><rect width="1200" height="630" fill="url(#grid)"/>
+  <rect x="72" y="70" width="70" height="70" rx="14" fill="#193226" stroke="#8ce69d" stroke-opacity=".5"/>
+  <path d="M91 88v30a7 7 0 0 1-7 7m22 0V91l12 14 12-14v34" fill="none" stroke="#8ce69d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="170" y="112" fill="#eaf4e9" font-family="Arial,sans-serif" font-size="27" font-weight="700">Jonathan Martins</text>
+  <text x="170" y="143" fill="#8fa797" font-family="monospace" font-size="16">@JonathanCosta</text>
+  <text x="72" y="286" fill="#8ce69d" font-family="monospace" font-size="17" letter-spacing="4">DESENVOLVIMENTO WEB / E-COMMERCE / INFRAESTRUTURA</text>
+  <text x="72" y="370" fill="#f0f7ee" font-family="Arial,sans-serif" font-size="62" font-weight="700">Tecnologia que conecta</text>
+  <text x="72" y="444" fill="#8ce69d" font-family="Arial,sans-serif" font-size="62" font-weight="700">aplicações, operações</text>
+  <text x="72" y="518" fill="#8ce69d" font-family="Arial,sans-serif" font-size="62" font-weight="700">e infraestrutura.</text>
+  <text x="72" y="580" fill="#a7b8aa" font-family="monospace" font-size="15">PHP · E-COMMERCE · APIS · LINUX · DESDE 2013</text>
+  <text x="1128" y="580" text-anchor="end" fill="#6d8975" font-family="monospace" font-size="14">JM / 001</text>
+</svg>

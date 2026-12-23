@@ -1,0 +1,67 @@
+# Jonathan Martins — Portfólio
+
+> Desenvolvedor web com trajetória desde 2013. Desenvolvimento e sustentação de e-commerce, integrações entre sistemas e infraestrutura Linux. Mensagem central: tecnologia que conecta aplicações, operações e infraestrutura.
+
+Site: https://jonathancosta.github.io
+Contato: jonathan-m.costa@hotmail.com
+GitHub: https://github.com/JonathanCosta
+99Freelas: https://www.99freelas.com.br/user/jonathan-martins
+Idioma: pt-BR
+
+## Páginas
+
+- [Início](https://jonathancosta.github.io/): apresentação, especialidades, experiência profissional, laboratório, competências, método e contato.
+- [Sobre / Trajetória](https://jonathancosta.github.io/sobre/): experiência profissional (NoxVox, Nitro E-com e Total Metrica), formação em Análise e Desenvolvimento de Sistemas (2015–2017), cursos de aperfeiçoamento e princípios de trabalho.
+- [Projetos](https://jonathancosta.github.io/projetos/): catálogo de 23 projetos autorais, estudos técnicos e cases profissionais.
+
+## Projetos publicados (23)
+
+- [Integração entre e-commerce e ERP](https://jonathancosta.github.io/projetos/integracao-ecommerce-erp/): Arquitetura de integração entre loja virtual, ERP e processos operacionais, com implementação, manutenção e evolução de fluxos comerciais.
+- [Marlon Abboud — Ecossistema Digital Fitness](https://jonathancosta.github.io/projetos/marlon-abboud-ecossistema-fitness/): Ecossistema digital para consultoria fitness, iniciado em 2018, com gestão de alunos e treinos, comercialização de planos e estrutura replicável para outros profissionais.
+- [mercadinho](https://jonathancosta.github.io/projetos/smartcheck-lista-de-compras/): Aplicação instalável para organizar compras por categorias, calcular totais e manter listas no dispositivo.
+- [Veste — Look do Dia](https://jonathancosta.github.io/projetos/veste-look-do-dia/): Guarda-roupa virtual para organizar peças, montar looks e registrar o uso no calendário.
+- [Maré — Acompanhamento Pessoal](https://jonathancosta.github.io/projetos/mare-acompanhamento-pessoal/): Aplicação de acompanhamento pessoal com registros históricos, calendário, gráficos e backup local.
+- [Aventura do Alfabeto](https://jonathancosta.github.io/projetos/aventura-do-alfabeto/): Jogo educativo interativo com quatro fases, reconhecimento de letras, áudio e progresso local.
+- [Exploradores do Espaço](https://jonathancosta.github.io/projetos/exploradores-do-espaco/): Aplicação educativa sobre o Sistema Solar, com aprendizagem, três quizzes, narração e efeitos sonoros.
+- [Plataforma SaaS de e-commerce](https://jonathancosta.github.io/projetos/plataforma-saas-ecommerce/): Desenvolvimento e evolução de plataforma SaaS de e-commerce com arquitetura PHP MVC, multi-tenant e serviços de apoio.
+- [Otimização de consultas MySQL](https://jonathancosta.github.io/projetos/otimizacao-performance-mysql/): Estudo técnico sobre diagnóstico e otimização de consultas MySQL com EXPLAIN e índices.
+- [Integrações com marketplaces](https://jonathancosta.github.io/projetos/integracoes-marketplaces/): Integrações profissionais com Amazon FBA, Mercado Livre, Shopee, hubs e ERP para catálogo e pedidos.
+- [Integrações logísticas e cálculo de frete](https://jonathancosta.github.io/projetos/integracoes-logistica-e-frete/): Integrações logísticas para Correios e Melhor Envio, com cubagem, embalagens, checkout e expedição.
+- [Integração de pagamentos](https://jonathancosta.github.io/projetos/integracao-pagamentos/): Integrações de pagamentos para checkout, PIX, cartões, tokenização e confirmação de transações.
+- [Infraestrutura e sustentação de plataforma SaaS](https://jonathancosta.github.io/projetos/infraestrutura-saas-aws-docker/): Configuração, diagnóstico e sustentação de ambientes Linux e AWS para aplicações comerciais.
+- [Proteção de aplicações com Cloudflare](https://jonathancosta.github.io/projetos/seguranca-aplicacoes-cloudflare/): Configuração e manutenção de proteção de aplicações web com WAF, Rate Limiting e Turnstile.
+- [HookRunner — Webhooks assíncronos para WooCommerce](https://jonathancosta.github.io/projetos/hookrunner-woocommerce-webhooks/): Plugin experimental para processar webhooks WooCommerce de forma assíncrona.
+- [Controle de Validade](https://jonathancosta.github.io/projetos/controle-de-validade/): PWA para registrar produtos e validades, ler EAN, consultar itens, gerar relatórios e manter dados localmente.
+- [TabelaMedidas](https://jonathancosta.github.io/projetos/tabelamedidas-php/): Aplicação PHP sob encomenda para um atelier controlar solicitações, peças, quantidades e medidas.
+- [Migração Magento / OpenMage](https://jonathancosta.github.io/projetos/migracao-magento-openmage/): Migração de ambiente Magento/OpenMage concluída em produção, com trabalho em equipe.
+- [Operação integrada Shopify, Omie e Frenet](https://jonathancosta.github.io/projetos/operacao-shopify-omie-frenet/): Diagnóstico e suporte de operação integrada entre Shopify, Omie, Frenet, pagamentos e APIs.
+- [Enriquecimento de catálogo com IA multimodal](https://jonathancosta.github.io/projetos/enriquecimento-catalogo-gemini/): Integração funcional da API Gemini para gerar texto e imagem estruturados para catálogos de clientes.
+- [Orquestração de tarefas e processamento agendado](https://jonathancosta.github.io/projetos/orquestracao-cron-jobs/): Arquitetura de processamento com Cron separado dos jobs, workers e execução assíncrona.
+- [dimdim — Gestão Financeira Fricção Zero](https://jonathancosta.github.io/projetos/friccao/): Aplicação de gestão financeira com lançamentos, categorias, PIN, dashboard e gráficos.
+- [Desborocoxando](https://jonathancosta.github.io/projetos/desborocoxando/): Aplicação para registros, dashboard, calendário, gráficos e backup.
+
+## Serviços
+
+- Desenvolvimento de software e plataformas SaaS
+- Desenvolvimento e sustentação de e-commerce
+- Integrações comerciais e automação
+- Performance, banco de dados e diagnóstico
+- Infraestrutura, sustentação e segurança
+- Consultoria técnica e sustentação de sistemas
+
+## Experiência
+
+- 2013–2019 · NoxVox: desenvolvimento web e web design, com primeiros contatos com infraestrutura.
+- 2019–2021 · Nitro E-com: suporte e desenvolvimento de e-commerces, com infraestrutura dos ambientes.
+- 2021 · Total Metrica: Tech Leader, com liderança da equipe de desenvolvimento, integrações, arquitetura e infraestrutura, com foco em Magento.
+- 2022–2026 · Nitro E-com: desenvolvimento, arquitetura, infraestrutura e segurança; evolução da plataforma Nox para SaaS multi-tenant.
+- Responsabilidade pela infraestrutura como competência transversal desde 2019.
+- Formação: Análise e Desenvolvimento de Sistemas (2015–2017).
+- Cursos: 27 cursos de aperfeiçoamento na Udemy, agrupados por área em https://jonathancosta.github.io/sobre/#formacao
+
+A Nitro E-com é citada como experiência profissional, não como vínculo atual.
+
+## Optional
+
+- [llms-full.txt](https://jonathancosta.github.io/llms-full.txt): conteúdo completo das páginas principais.
+- [sitemap](https://jonathancosta.github.io/sitemap-index.xml): mapa do site para buscadores.
