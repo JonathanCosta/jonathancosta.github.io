@@ -49,6 +49,8 @@ export interface Project {
   context: string;
   challenge: string;
   approach: string;
+  /** Aprendizado pessoal do projeto autoral, em primeira pessoa. */
+  learning?: string;
   decisions: string[];
   role: string;
   technologies: string[];
@@ -146,6 +148,7 @@ export const projects: Project[] = ([
     category: 'pwa', categoryLabel: 'PWA / Offline-first', kind: 'Projeto autoral',
     summary: 'Criei uma aplicação instalável para organizar compras por categorias, calcular totais e manter listas no dispositivo.', context: 'Desenvolvi uma lista de compras que continua útil sem conexão e permite compartilhar seu conteúdo.', challenge: 'Implementei uma PWA com persistência local e compartilhamento textual por Web Share ou Clipboard.',
     approach: 'Organizei a aplicação por categorias, com totais, modos de uso, backup e Service Worker.',
+    learning: 'Fiz este projeto como estudo para uso próprio, mantendo as dependências mínimas.',
     decisions: [
       'Persisti dados com IndexedDB via Dexie.',
       'Mantive os fluxos principais no navegador.',
@@ -164,6 +167,7 @@ export const projects: Project[] = ([
     category: 'pwa', categoryLabel: 'PWA / Local-first', kind: 'Projeto autoral',
     summary: 'Criei um guarda-roupa virtual para organizar peças, montar looks e registrar o uso no calendário, de uso pessoal.', context: 'Organizei peças e imagens sem exigir conta em nuvem, mantendo os dados no dispositivo; projeto de uso pessoal com foco em aprendizado de layout/design e tratativa de imagens.', challenge: 'Implementei persistência local, processamento de imagens no navegador e backup em ZIP com dados e imagens.',
     approach: 'Trabalhei com peças, looks, calendário, backup local e tratamento de imagens no cliente; foquei em aprendizado de layout/design e tratativa de imagens.',
+    learning: 'Aprendi layout e design e a tratar imagens no navegador.',
     decisions: [
       'Usei IndexedDB via Dexie.',
       'Processei imagens localmente, incluindo Canvas/WebP.',
@@ -182,6 +186,7 @@ export const projects: Project[] = ([
     category: 'pwa', categoryLabel: 'PWA / Acompanhamento', kind: 'Projeto autoral',
     summary: 'Desenvolvi uma aplicação de acompanhamento pessoal com registros históricos, calendário, gráficos e backup local, em uso real.', context: 'Mantive o histórico sob controle do usuário, sem exigir cadastro em nuvem para os fluxos locais; estudo em uso real.', challenge: 'Construí uma interface local-first com IndexedDB, backup JSON e recursos de calendário e gráficos, com foco principal na rotina de notificações.',
     approach: 'Implementei persistência local e exportação manual; há um Worker/Cloudflare D1 separado na arquitetura para inscrições e notificações push opcionais, mas a validação de push parou no subscribe.',
+    learning: 'Aprendi a montar uma rotina de notificações.',
     decisions: [
       'Separei histórico local do serviço remoto opcional.',
       'Usei backup JSON para exportação e restauração.',
@@ -200,6 +205,7 @@ export const projects: Project[] = ([
     category: 'educativo', categoryLabel: 'Educativo / Áudio', kind: 'Projeto autoral',
     summary: 'Criei um jogo educativo interativo com quatro fases, reconhecimento de letras, áudio e progresso local; foi meu primeiro projeto usando só Gemini.', context: 'Combinei interação e feedback sonoro em uma experiência leve para dispositivos móveis; PWA pedagógico de página única para crianças aprenderem alfabeto e palavras.', challenge: 'Usei Web Speech e Web Audio, progresso em localStorage e cache por Service Worker.',
     approach: 'Implementei quatro fases, narração, efeitos sonoros, progresso local e PWA; foi meu primeiro projeto usando só Gemini.',
+    learning: 'Foi meu primeiro projeto feito só com Gemini: um PWA pedagógico pequeno.',
     decisions: [
       'Usei APIs nativas de voz e áudio.',
       'Persisti o progresso localmente.',
@@ -219,6 +225,7 @@ export const projects: Project[] = ([
     category: 'educativo', categoryLabel: 'Educativo / Gamificação', kind: 'Projeto autoral',
     summary: 'Criei um PWA educativo infantil sobre o Sistema Solar, com aprendizagem, quizzes, narração em pt-BR e efeitos sonoros, feito apenas com Gemini.', context: 'Apresentei conteúdos interativos sobre o Sistema Solar em uma aplicação responsiva para crianças.', challenge: 'Implementei módulos estáticos com Web Speech, efeitos de áudio e PWA.',
     approach: 'Trabalhei com aprendizagem, quizzes, narração em pt-BR e efeitos sonoros; feito apenas com Gemini.',
+    learning: 'Fiz o projeto só com Gemini e aprendi a trabalhar interação e áudio para crianças.',
     decisions: [
       'Organizei o conteúdo em módulos.',
       'Usei Web Speech API para narração em pt-BR.',
@@ -349,6 +356,7 @@ export const projects: Project[] = ([
     category: 'experimental', categoryLabel: 'WooCommerce / Integrações', kind: 'Projeto autoral',
     summary: 'Desenvolvi um plugin experimental para processar webhooks WooCommerce de forma assíncrona.', context: 'Trabalhei com webhooks que precisam lidar com falhas e reenvios sem bloquear a requisição original.', challenge: 'Usei Action Scheduler para organizar a execução; concluí e testei retentativas e logs com sucesso.',
     approach: 'Concluí Action Scheduler, retentativas e logs.',
+    learning: 'Aprendi desenvolvimento de plugin WordPress e o uso dos eventos do WordPress.',
     decisions: [
       'Desacoplei o processamento da requisição original.',
       'Registrei o ciclo de vida dos eventos.',
@@ -365,6 +373,7 @@ export const projects: Project[] = ([
     category: 'pwa', categoryLabel: 'PWA / Gestão local', kind: 'Projeto autoral',
     summary: 'Desenvolvi uma PWA em TypeScript vanilla para registrar produtos e validades, ler EAN, consultar itens, gerar relatórios e manter dados localmente, em uso real em ambiente de trabalho.', context: 'Desenvolvi o app para registrar produtos rapidamente e consultar vencimentos sem depender de conexão constante; uso real em ambiente de trabalho para gerenciar validades.', challenge: 'Implementei persistência IndexedDB, leitura de código, backup/restauração, relatórios e consulta externa opcional, com foco em separação de responsabilidades.',
     approach: 'Usei TypeScript vanilla para um app leve e simples, com foco em separação de responsabilidades; confirmei no repositório auditado Vite, TypeScript, PWA/offline, idb, ZXing, relatórios e testes presentes. A consulta externa usa um proxy em Cloudflare Worker para consultar a Americanas.',
+    learning: 'Aprendi a separar responsabilidades em um app leve de TypeScript vanilla.',
     decisions: [
       'Mantive registros no dispositivo.',
       'Permiti leitura EAN e backup/restauração.',
@@ -481,6 +490,7 @@ export const projects: Project[] = ([
     category: 'experimental', categoryLabel: 'Projeto autoral / Experimental', kind: 'Projeto autoral',
     summary: 'Desenvolvi uma aplicação para registros, dashboard, calendário, gráficos e backup; é meu único projeto React da série autoral.', context: 'Explorei uma aplicação web de organização de registros com tipagem estrita e validação de dados.', challenge: 'Construí uma interface React em TypeScript strict com dados estruturados validados, visualizações e recursos de backup.',
     approach: 'Implementei registros, dashboard, calendário, gráficos e backup, confirmados no repositório, com 37 testes automatizados, validação dupla TypeScript + Zod nas leituras de storage e aparato de agentes versionado (coordenador com permissões graduadas, 8 agentes, 6 skills, comandos de verificação, blueprints e plano em 10 estágios).',
+    learning: 'Aprendi React, validação com Zod e orquestração completa de agentes — os três. Em todos os projetos autorais tentei uma abordagem diferente com os agentes; aqui foi a orquestração completa.',
     decisions: [
       'Usei TypeScript strict e Zod na validação das leituras de storage.',
       'Organizei os registros em calendário e gráficos.',
