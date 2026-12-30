@@ -180,7 +180,7 @@ export const projects: Project[] = ([
   {
     slug: 'mare-acompanhamento-pessoal', name: 'Maré — Acompanhamento Pessoal', eyebrow: 'PWA / Registros locais',
     category: 'pwa', categoryLabel: 'PWA / Acompanhamento', kind: 'Projeto autoral',
-    summary: 'Aplicação de acompanhamento pessoal com registros históricos, calendário, gráficos e backup local, usada pela esposa do autor.', context: 'Manter o histórico sob controle do usuário, sem exigir cadastro em nuvem para os fluxos locais; estudo usado pela esposa do autor.', challenge: 'Interface local-first com IndexedDB, backup JSON e recursos de calendário e gráficos, com foco principal na rotina de notificações.',
+    summary: 'Aplicação de acompanhamento pessoal com registros históricos, calendário, gráficos e backup local, em uso real.', context: 'Manter o histórico sob controle do usuário, sem exigir cadastro em nuvem para os fluxos locais; estudo em uso real.', challenge: 'Interface local-first com IndexedDB, backup JSON e recursos de calendário e gráficos, com foco principal na rotina de notificações.',
     approach: 'Persistência local e exportação manual; há um Worker/Cloudflare D1 separado na arquitetura para inscrições e notificações push opcionais, mas a validação de push parou no subscribe.',
     decisions: [
       'Separar histórico local do serviço remoto opcional.',
@@ -192,13 +192,13 @@ export const projects: Project[] = ([
     demo: 'https://jonathancosta.github.io/mare-app/',
     repository: 'https://github.com/JonathanCosta/mare-app',
     featured: true, visual: 'calendar',
-    disclosure: 'Projeto autoral com demo e repositório públicos; testes estão presentes no repositório. Estudo usado pela esposa do autor, com foco principal na rotina de notificações; a validação de push parou no subscribe e não há promessa de push entregue.',
+    disclosure: 'Projeto autoral com demo e repositório públicos; testes estão presentes no repositório. Estudo em uso real, com foco principal na rotina de notificações; a validação de push parou no subscribe e não há promessa de push entregue.',
     status: 'publicado', publicationStatus: 'publicado',
   },
   {
     slug: 'aventura-do-alfabeto', name: 'Aventura do Alfabeto', eyebrow: 'Educativo / Áudio',
     category: 'educativo', categoryLabel: 'Educativo / Áudio', kind: 'Projeto autoral',
-    summary: 'Jogo educativo interativo com quatro fases, reconhecimento de letras, áudio e progresso local, primeiro projeto do autor usando só Gemini.', context: 'Combinar interação e feedback sonoro em uma experiência leve para dispositivos móveis; PWA pedagógico de página única para o filho aprender alfabeto e palavras.', challenge: 'Uso de Web Speech e Web Audio, progresso em localStorage e cache por Service Worker.',
+    summary: 'Jogo educativo interativo com quatro fases, reconhecimento de letras, áudio e progresso local, primeiro projeto do autor usando só Gemini.', context: 'Combinar interação e feedback sonoro em uma experiência leve para dispositivos móveis; PWA pedagógico de página única para crianças aprenderem alfabeto e palavras.', challenge: 'Uso de Web Speech e Web Audio, progresso em localStorage e cache por Service Worker.',
     approach: 'Quatro fases, narração, efeitos sonoros, progresso local e PWA; primeiro projeto do autor usando só Gemini.',
     decisions: [
       'Usar APIs nativas de voz e áudio.',
@@ -363,7 +363,7 @@ export const projects: Project[] = ([
   {
     slug: 'controle-de-validade', name: 'Controle de Validade', eyebrow: 'PWA / Offline-first',
     category: 'pwa', categoryLabel: 'PWA / Gestão local', kind: 'Projeto autoral',
-    summary: 'PWA em TypeScript vanilla para registrar produtos e validades, ler EAN, consultar itens, gerar relatórios e manter dados localmente, usado no trabalho da esposa do autor.', context: 'Registrar produtos rapidamente e consultar vencimentos sem depender de conexão constante; uso real no trabalho da esposa do autor gerenciando validades.', challenge: 'Persistência IndexedDB, leitura de código, backup/restauração, relatórios e consulta externa opcional, com foco em separação de responsabilidades.',
+    summary: 'PWA em TypeScript vanilla para registrar produtos e validades, ler EAN, consultar itens, gerar relatórios e manter dados localmente, em uso real em ambiente de trabalho.', context: 'Registrar produtos rapidamente e consultar vencimentos sem depender de conexão constante; uso real em ambiente de trabalho para gerenciar validades.', challenge: 'Persistência IndexedDB, leitura de código, backup/restauração, relatórios e consulta externa opcional, com foco em separação de responsabilidades.',
     approach: 'TypeScript vanilla para um app leve e simples, com foco em separação de responsabilidades; o repositório auditado confirma Vite, TypeScript, PWA/offline, idb, ZXing, relatórios e testes presentes. A consulta externa usa um proxy em Cloudflare Worker para consultar a Americanas.',
     decisions: [
       'Manter registros no dispositivo.',
@@ -375,7 +375,7 @@ export const projects: Project[] = ([
     demo: 'https://jonathancosta.github.io/controle-validade/',
     repository: 'https://github.com/JonathanCosta/controle-validade',
     featured: true, visual: 'list',
-    disclosure: 'Projeto autoral com demo e repositório públicos, usado no trabalho da esposa do autor; a consulta externa passa por proxy em Cloudflare Worker para consultar a Americanas e depende de terceiros, sem garantia de disponibilidade.',
+    disclosure: 'Projeto autoral com demo e repositório públicos, em uso real em ambiente de trabalho; a consulta externa passa por proxy em Cloudflare Worker para consultar a Americanas e depende de terceiros, sem garantia de disponibilidade.',
     status: 'publicado', publicationStatus: 'publicado',
   },
   {
