@@ -474,6 +474,7 @@ export const projects: Project[] = ([
     context: 'Registrar e consultar as finanças da casa com os dados sob controle próprio, sem servidor dedicado, funcionando localmente e convergindo entre aparelhos, além de permitir que agentes de IA lancem e consultem informações de forma controlada.',
     challenge: 'Conciliei uso offline local-first com sincronização multi-device real, mantive o backend self-hosted em Google Sheets via Apps Script sem servidor próprio e expus endpoints para agentes de IA com autenticação, escopo, idempotência e auditoria, sem abrir mão de segurança e previsibilidade.',
     approach: 'Construí um PWA em Vue 3 e TypeScript com dados locais em Dexie/IndexedDB, sincronização push + pull contra Apps Script usando cursor de servidor, last-write-wins com versão, soft delete e lock no servidor. Sobre o mesmo backend, expus endpoints autenticados separados para escrita (criar lançamento) e leitura resumida (agregados semanais), com setup configurável na tela inicial para qualquer pessoa usar com a própria planilha.',
+    learning: 'Aprendi a construir um fluxo de PWA seguro e sem fricção, com sincronização multi-device usando uma planilha como backend.',
     decisions: [
       'Mantive os dados locais em IndexedDB via Dexie e sincronizei com Google Sheets via Apps Script, sem servidor próprio.',
       'Implementei sincronização multi-device com push + pull, cursor de servidor, last-write-wins com versão e soft delete propagando entre aparelhos.',
