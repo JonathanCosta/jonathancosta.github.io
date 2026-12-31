@@ -136,11 +136,11 @@ Tecnologias: Vue 3, JavaScript, Vite, Dexie, IndexedDB, PWA.
 
 ### Maré — Acompanhamento Pessoal
 
-Desenvolvi uma aplicação de acompanhamento pessoal com registros históricos, calendário, gráficos e backup local, em uso real.
+Desenvolvi uma aplicação de acompanhamento pessoal com registros históricos, calendário, controle de hábitos no Diário e estatísticas por ciclo, gráficos e backup local, em uso real.
 
-O que eu quis aprender: Aprendi a montar uma rotina de notificações.
+O que eu quis aprender: Aprendi a montar uma rotina de notificações e a organizar dados locais de hábitos e estatísticas por ciclo sem tratar falta de registro como zero.
 
-Tecnologias: Vue 3, Dexie, IndexedDB, PWA, Calendário, Gráficos.
+Tecnologias: Vue 3, Dexie, IndexedDB, PWA, Calendário, Gráficos, Chart.js.
 
 ### Aventura do Alfabeto
 
