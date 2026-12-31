@@ -74,6 +74,9 @@ const projectSchema = {
         <section><p class="eyebrow">01 / CONTEXTO</p><h2>O cenário</h2><p>{project.context}</p></section>
         <section><p class="eyebrow">02 / DESAFIO</p><h2>O problema a resolver</h2><p>{project.challenge}</p></section>
         <section><p class="eyebrow">03 / ABORDAGEM</p><h2>Como a solução foi pensada</h2><p>{project.approach}</p></section>
+        {project.learning && (
+          <section><p class="eyebrow">APRENDIZADO</p><h2>O que eu quis aprender</h2><p>{project.learning}</p></section>
+        )}
         <section><p class="eyebrow">04 / DECISÕES TÉCNICAS</p><h2>Escolhas de arquitetura</h2><ul>{project.decisions.map((decision) => <li>{decision}</li>)}</ul></section>
         <section><p class="eyebrow">05 / TECNOLOGIAS</p><h2>Stack relacionada</h2><div class="tag-list tag-list--large">{project.technologies.map((technology) => <span>{technology}</span>)}</div></section>
         {project.results && project.results.length > 0 && (
