@@ -108,139 +108,157 @@ Cursos de aperfeiçoamento realizados na Udemy, sem datas individuais registrada
 
 ### Integração entre e-commerce e ERP
 
-Arquitetura de integração entre loja virtual, ERP e processos operacionais, com implementação, manutenção e evolução de fluxos comerciais.
+Projetei a arquitetura de integração entre loja virtual, ERP e processos operacionais, com implementação, manutenção e evolução de fluxos comerciais.
 
 Tecnologias: PHP, MySQL, REST, Webhooks, Linux, Nginx.
 
 ### Marlon Abboud — Ecossistema Digital Fitness
 
-Ecossistema digital para consultoria fitness, iniciado em 2018: gestão de alunos e treinos, comercialização de planos e estrutura replicável para outros profissionais. Plataforma principal em Magento/OpenMage, landing pages comerciais e ambiente de revenda, com infraestrutura AWS e integrações PagBank/Wirecard. Indicadores informados pelo cliente: mais de 1.600 vendas e biblioteca com centenas de exercícios e vídeos.
+Iniciei em 2018 um ecossistema digital para consultoria fitness: gestão de alunos e treinos, comercialização de planos e estrutura replicável para outros profissionais. Plataforma principal em Magento/OpenMage, landing pages comerciais e ambiente de revenda, com infraestrutura AWS e integrações PagBank/Wirecard. Indicadores informados pelo cliente: mais de 1.600 vendas e biblioteca com centenas de exercícios e vídeos.
 
 Tecnologias: Magento, OpenMage, AWS, PagBank, Wirecard, E-commerce, SaaS.
 
 ### mercadinho
 
-Aplicação instalável para organizar compras por categorias, calcular totais e manter listas no dispositivo.
+Criei uma aplicação instalável para organizar compras por categorias, calcular totais e manter listas no dispositivo.
+
+O que eu quis aprender: Fiz este projeto como estudo para uso próprio, mantendo as dependências mínimas.
 
 Tecnologias: Vue 3, Vite, PWA, IndexedDB, Dexie, Service Worker, Playwright.
 
 ### Veste — Look do Dia
 
-Guarda-roupa virtual para organizar peças, montar looks e registrar o uso no calendário.
+Criei um guarda-roupa virtual para organizar peças, montar looks e registrar o uso no calendário, de uso pessoal.
+
+O que eu quis aprender: Aprendi layout e design e a tratar imagens no navegador.
 
 Tecnologias: Vue 3, JavaScript, Vite, Dexie, IndexedDB, PWA.
 
 ### Maré — Acompanhamento Pessoal
 
-Aplicação de acompanhamento pessoal com registros históricos, calendário, gráficos e backup local.
+Desenvolvi uma aplicação de acompanhamento pessoal com registros históricos, calendário, controle de hábitos no Diário e estatísticas por ciclo, gráficos e backup local, em uso real.
 
-Tecnologias: Vue 3, Dexie, IndexedDB, PWA, Calendário, Gráficos.
+O que eu quis aprender: Aprendi a montar uma rotina de notificações e a organizar dados locais de hábitos e estatísticas por ciclo sem tratar falta de registro como zero.
+
+Tecnologias: Vue 3, Dexie, IndexedDB, PWA, Calendário, Gráficos, Chart.js.
 
 ### Aventura do Alfabeto
 
-Jogo educativo interativo com quatro fases, reconhecimento de letras, áudio e progresso local.
+Criei um jogo educativo interativo com quatro fases, reconhecimento de letras, áudio e progresso local; foi meu primeiro projeto usando só Gemini.
+
+O que eu quis aprender: Foi meu primeiro projeto feito só com Gemini: um PWA pedagógico pequeno.
 
 Tecnologias: HTML5, CSS3, JavaScript, Web Speech API, Web Audio API, PWA.
 
 ### Exploradores do Espaço
 
-Aplicação educativa sobre o Sistema Solar, com aprendizagem, três quizzes, narração e efeitos sonoros.
+Criei um PWA educativo infantil sobre o Sistema Solar, com aprendizagem, quizzes, narração em pt-BR e efeitos sonoros, feito apenas com Gemini.
+
+O que eu quis aprender: Fiz o projeto só com Gemini e aprendi a trabalhar interação e áudio para crianças.
 
 Tecnologias: HTML5, JavaScript, Tailwind CSS, Web Speech API, Service Worker, PWA.
 
 ### Plataforma SaaS de e-commerce
 
-Desenvolvimento e evolução de plataforma SaaS de e-commerce com arquitetura PHP MVC, multi-tenant e serviços de apoio.
+Desenvolvi e evoluí uma plataforma SaaS de e-commerce com arquitetura PHP MVC, multi-tenant e serviços de apoio.
 
 Tecnologias: PHP MVC, Multi-tenant, RabbitMQ, Redis, Algolia, MySQL, APIs, JavaScript, Docker, fail2ban, Nginx.
 
 ### Otimização de consultas MySQL
 
-Estudo técnico sobre diagnóstico e otimização de consultas MySQL com EXPLAIN e índices.
+Realizei um estudo técnico sobre diagnóstico e otimização de consultas MySQL.
 
 Tecnologias: MySQL, SQL, EXPLAIN, Índices.
 
 ### Integrações com marketplaces
 
-Integrações profissionais com Amazon FBA, Mercado Livre, Shopee, hubs e ERP para catálogo e pedidos.
+Implementei integrações profissionais com Amazon FBA, Mercado Livre, Shopee, hubs e ERP para catálogo e pedidos.
 
 Tecnologias: Amazon FBA, Mercado Livre, Shopee, Hubs, ERP, APIs REST.
 
 ### Integrações logísticas e cálculo de frete
 
-Integrações logísticas para Correios e Melhor Envio, com cubagem, embalagens, checkout e expedição.
+Implementei integrações logísticas para Correios e Melhor Envio, com cubagem, embalagens, checkout e expedição.
 
 Tecnologias: PHP, APIs REST, Correios, Melhor Envio, Cubagem, Embalagens.
 
 ### Integração de pagamentos
 
-Integrações de pagamentos para checkout, PIX, cartões, tokenização e confirmação de transações.
+Implementei integrações de pagamentos para checkout, PIX, cartões, tokenização e confirmação de transações.
 
 Tecnologias: PHP, Rede/eRede, Cielo, Pagar.me, Mercado Pago, Netcred, PIX, Cartão, Tokenização.
 
 ### Infraestrutura e sustentação de plataforma SaaS
 
-Configuração, diagnóstico e sustentação de ambientes Linux e AWS para aplicações comerciais.
+Configurei, diagnostiquei e sustentei ambientes Linux e AWS para aplicações comerciais.
 
 Tecnologias: Linux, Ubuntu, Nginx, Apache, PHP-FPM, Docker, Docker Compose, Supervisord, Redis, RabbitMQ, Fail2ban, MySQL, SSH, UpCloud, S3.
 
 ### Proteção de aplicações com Cloudflare
 
-Configuração e manutenção de proteção de aplicações web com WAF, Rate Limiting e Turnstile.
+Configurei e mantive proteção de aplicações web com WAF, Rate Limiting e Turnstile.
 
 Tecnologias: Cloudflare, WAF, Rate Limiting, Turnstile, Logs.
 
 ### HookRunner — Webhooks assíncronos para WooCommerce
 
-Plugin experimental para processar webhooks WooCommerce de forma assíncrona.
+Desenvolvi um plugin experimental para processar webhooks WooCommerce de forma assíncrona.
+
+O que eu quis aprender: Aprendi desenvolvimento de plugin WordPress e o uso dos eventos do WordPress.
 
 Tecnologias: PHP, WordPress, WooCommerce, Webhooks, MySQL, Action Scheduler.
 
 ### Controle de Validade
 
-PWA para registrar produtos e validades, ler EAN, consultar itens, gerar relatórios e manter dados localmente.
+Desenvolvi uma PWA em TypeScript vanilla para registrar produtos e validades, ler EAN, consultar itens, gerar relatórios e manter dados localmente, em uso real em ambiente de trabalho.
+
+O que eu quis aprender: Aprendi a separar responsabilidades em um app leve de TypeScript vanilla.
 
 Tecnologias: Vite, TypeScript, PWA, IndexedDB, idb, ZXing, Service Worker.
 
 ### TabelaMedidas
 
-Aplicação PHP sob encomenda para um atelier controlar solicitações, peças, quantidades e medidas.
+Desenvolvi uma aplicação PHP sob encomenda para um atelier controlar solicitações, peças, quantidades e medidas.
 
 Tecnologias: PHP 8.1+, Composer, PSR-4, FastRoute, PSR-15, Eloquent, Laminas SessionManager, Respect Validation, Mustache, AdminLTE.
 
 ### Migração Magento / OpenMage
 
-Migração de ambiente Magento/OpenMage concluída em produção, com trabalho em equipe.
+Participei da migração de ambiente Magento/OpenMage, concluída em produção, com trabalho em equipe.
 
 Tecnologias: Magento, OpenMage, PHP, MySQL, Redis, OpenSearch, Porto, Mirasvit.
 
 ### Operação integrada Shopify, Omie e Frenet
 
-Diagnóstico e suporte de operação integrada entre Shopify, Omie, Frenet, pagamentos e APIs.
+Diagnostiquei e dei suporte a uma operação integrada entre Shopify, Omie, Frenet, pagamentos e APIs.
 
 Tecnologias: Shopify, Omie, Frenet, Pagamentos, APIs.
 
 ### Enriquecimento de catálogo com IA multimodal
 
-Integração funcional da API Gemini para gerar texto e imagem estruturados para catálogos de clientes.
+Integrei funcionalmente a API Gemini para gerar texto e imagem estruturados para catálogos de clientes.
 
 Tecnologias: PHP, Google Gemini API, JSON, APIs REST, Catálogo de produtos.
 
 ### Orquestração de tarefas e processamento agendado
 
-Arquitetura de processamento com Cron separado dos jobs, workers e execução assíncrona.
+Estruturei uma arquitetura de processamento com Cron separado dos jobs, workers e execução assíncrona.
 
 Tecnologias: PHP, Infraestrutura, Cron, Jobs, Workers, Processamento assíncrono.
 
 ### dimdim — Gestão Financeira Fricção Zero
 
-Aplicação de gestão financeira com lançamentos, categorias, PIN, dashboard e gráficos.
+Desenvolvi um PWA local-first de finanças da casa, com dados em IndexedDB, sincronização multi-device via Google Sheets/Apps Script e acesso autenticado para agentes de IA.
 
-Tecnologias: Vue 3, TypeScript, Vite, Tailwind CSS, Dexie, IndexedDB, ApexCharts, PWA.
+O que eu quis aprender: Aprendi a construir um fluxo de PWA seguro e sem fricção, com sincronização multi-device usando uma planilha como backend.
+
+Tecnologias: Vue 3, TypeScript, Vite, Tailwind CSS, Dexie, IndexedDB, ApexCharts, PWA, Google Apps Script, Google Sheets.
 
 ### Desborocoxando
 
-Aplicação para registros, dashboard, calendário, gráficos e backup.
+Desenvolvi uma aplicação para registros, dashboard, calendário, gráficos e backup; é meu único projeto React da série autoral.
+
+O que eu quis aprender: Aprendi React, validação com Zod e orquestração completa de agentes — os três. Em todos os projetos autorais tentei uma abordagem diferente com os agentes; aqui foi a orquestração completa.
 
 Tecnologias: React 18, TypeScript, Vite, Tailwind CSS, Recharts, Zod, PWA.
 
